@@ -32,45 +32,10 @@ This page will be where the owner can manage(get/edit/delete) all steps.
 
 
 
-## `/preview`
+## `<subdomain>/`
 
-This page will be where the user can get all items, manage(edit/delete) a menu item for their restaurant.
+This page will allow the current user to view the current application selectors.
 
-* `GET /restaurantId/menuItems`
-* `PUT /menuItems/menuItemId`
-* `DELETE /menuItems/menuItemId`
+## `<subdomain-preview>/`
 
-
-## /restaurantId/menuItems/new
-
-This page will be where the user can create a menu item for their restaurant.
-
-* `POST /menuItems`
-
-
-## /search
-
-This page will display the search results if a user searches for a particular restaurant name.
-
-* `GET /restaurants`
-
-## /session
-
-This will be the user account settings page where the user can manage all of their user information, reviews, and restaurants. This page also includes a nav bar, which allows the user to modify their shopping cart, login, and logout.
-
-* `PUT /users/:userId`
-* `DELETE /users/:userId`
-* `PUT /reviews/:reviewId`
-* `DELETE reviews/:reviewId`
-* `PUT /restaurants/:restaurantId`
-* `DELETE /restaurants/:restaurantId`
-
-## Navbar
-
-* `GET /shoppingCart`
-* `DELETE /shoppingCart`
-* `GET /shoppingCartItems/:shoppingCartItemId`
-* `PUT /shoppingCartItems/:shoppingCartItemId`
-* `DELETE /shoppingCartItems/:shoppingCartItemId`
-* `GET /login`
-* `GET /signup`
+This page will allow the current user to record steps.
