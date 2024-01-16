@@ -4,7 +4,7 @@ Welcome to the TumbleWe wiki!
 
 [Database Schema](https://github.com/selina350/TumbleWe/wiki/Database-schema)
 
-[FrontEnd Routes](https://github.com/selina350/TumbleWe/wiki/frontend-routes)
+[FrontEnd Routes](https://github.com/selina350/TumbleWe/wiki/Front-End-Routes)
 
 [BackEnd APIs](https://github.com/selina350/TumbleWe/wiki/backend-apis)
 
