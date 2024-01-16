@@ -6,6 +6,6 @@ Welcome to the TumbleWe wiki!
 
 [FrontEnd Routes](https://github.com/selina350/TumbleWe/wiki/Front-End-Routes)
 
-[BackEnd APIs](https://github.com/selina350/TumbleWe/wiki/backend-apis)
+[REST APIs](https://github.com/selina350/TumbleWe/wiki/REST-API)
 
 [User Story](https://github.com/selina350/TumbleWe/wiki/User-story)
